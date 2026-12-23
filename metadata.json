@@ -1,0 +1,5 @@
+{
+  "name": "CyberRisk Manager (CRM)",
+  "description": "A platform for continuous security risk management, automating asset valuation, threat analysis, control application (ISO 27001, ENS), and tracking treatment plans based on a detailed Product Requirements Document.",
+  "requestFramePermissions": []
+}
